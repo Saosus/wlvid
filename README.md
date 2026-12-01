@@ -9,6 +9,8 @@ Written in C (FFmpeg + EGL/GLES2 + `wlr-layer-shell`), no mpv, no GStreamer, no 
 Built primarily for **Arch Linux + Hyprland**, and works on other compositors that implement
 `wlr-layer-shell` (Sway, river, niri, labwc, Wayfire, ...).
 
+TOTALLY VIBECODED.
+
 ## Contents
 
 - [Features](#features)
